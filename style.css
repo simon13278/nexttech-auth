@@ -1,0 +1,79 @@
+/* NextTech Hub colours, taken from the logo */
+:root {
+    --navy: #0a1830;
+    --panel: #10223f;
+    --blue: #3db2ff;
+    --teal: #0fc5d0;
+    --text: #e8f1ff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 20px;
+}
+.center { display: flex; align-items: center; justify-content: center; }
+.card {
+    width: 100%;
+    max-width: 400px;
+    background: var(--panel);
+    border: 1px solid #1d3a66;
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+}
+.wide { max-width: 900px; margin: 0 auto; text-align: left; }
+.logo { width: 200px; max-width: 100%; }
+h2 { margin: 10px 0 16px; color: var(--blue); }
+p { margin: 8px 0; }
+a { color: var(--teal); }
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #24477a;
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--text);
+    font-size: 16px;
+}
+input:focus { outline: 2px solid var(--teal); }
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 2px 0 12px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+.consent input {
+    width: auto;
+    flex: 0 0 auto;
+    margin: 2px 0 0;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(90deg, var(--blue), var(--teal));
+    color: var(--navy);
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover { filter: brightness(1.1); }
+.msg { padding: 10px; border-radius: 8px; }
+.error { background: #4a1c2b; color: #ffb3c0; }
+.success { background: #0f3d36; color: #9ff0d8; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+header button { width: auto; padding: 10px 24px; }
+.table-wrap { overflow-x: auto; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #1d3a66; }
+th { color: var(--teal); }
+.danger { background: #e5536b; color: #fff; padding: 6px 12px; width: auto; }
